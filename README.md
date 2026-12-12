@@ -98,6 +98,7 @@ Autonomous AI agents that can write, debug, and deploy code independently.
 - [Air](https://air.dev/) - AI agent platform for multitasking development workflows with human-in-the-loop control.
 - [Cline](https://cline.bot/) - Open-source VS Code coding agent with plan-and-act mode, MCP support, and compatibility with every major model provider.
 - [JetBrains Junie](https://www.jetbrains.com/junie/) - JetBrains' native AI coding agent integrated directly into JetBrains IDEs for autonomous coding tasks.
+- [Super Agent](https://super-agent.team/) - Always-on agent that runs Claude Code or Codex on your own Mac or Windows machines, with tasks sent from the web, WeChat or Telegram.
 
 ## 🔍 Code Review & Quality
 
