@@ -69,6 +69,7 @@ Full-featured AI-powered development environments and intelligent code assistant
 - [Amazon Q Developer](https://aws.amazon.com/q/developer/) - AWS AI coding assistant with real-time code suggestions, agentic task handling, and security scanning across VS Code, JetBrains, and CLI.
 - [Google Gemini Code Assist](https://codeassist.google/) - Google's enterprise AI coding assistant powered by Gemini models for VS Code and JetBrains.
 - [Augment Code](https://www.augmentcode.com/) - Agentic software development platform with organizational context engine, model routing, and pre-built agents for PR authoring, code review, and security.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## ⚡ Code Completion Tools
 
